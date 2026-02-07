@@ -1,0 +1,5 @@
+Check URLs
+Enable 2FA
+Avoid unknown links
+Verify emails
+Use strong passwords
